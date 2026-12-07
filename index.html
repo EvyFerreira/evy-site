@@ -390,6 +390,16 @@ footer a:hover{color:var(--gold)}
 @media (prefers-reduced-motion:reduce){.ticker .track,.big-ticker .track,.stamp svg{animation:none}.reveal{opacity:1;transform:none}.scroll-cue{animation:none}*{transition:none!important}}
 
 /* responsive */
+.logo,.nav .btn{white-space:nowrap}
+@media (max-width:1100px){.nav ul{gap:28px}}
+@media (max-width:1020px){
+  .burger{display:block}
+  .nav ul{position:fixed;inset:84px 0 auto 0;flex-direction:column;background:var(--espresso);padding:40px;gap:26px;border-bottom:1px solid var(--line-dark);transform:translateY(-140%);visibility:hidden;transition:transform .4s,visibility .4s;z-index:-1}
+  .nav ul.open{transform:none;visibility:visible}
+  .burger.x i:nth-child(1){transform:translateY(8px) rotate(45deg)}
+  .burger.x i:nth-child(2){opacity:0}
+  .burger.x i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+}
 @media (max-width:1020px){
   .hero-grid,.about-grid,.who-grid,.role-top{grid-template-columns:1fr;gap:60px}
   .hero-photo{justify-self:center;max-width:380px;width:calc(100% - 28px);margin-left:14px}
@@ -460,6 +470,7 @@ footer a:hover{color:var(--gold)}
       <li><a href="#services">Services</a></li>
       <li><a href="#process">Process</a></li>
       <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="/faq.html">FAQ</a></li>
       <li><a class="btn btn-line" href="https://calendly.com/evyferreira/discoverycall" target="_blank" rel="noopener">Book a call</a></li>
     </ul>
   </nav>
@@ -757,7 +768,7 @@ footer a:hover{color:var(--gold)}
       </div>
       <div>
         <h4>Explore</h4>
-        <ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#process">Process</a></li><li><a href="#testimonials">Testimonials</a></li></ul>
+        <ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#process">Process</a></li><li><a href="#testimonials">Testimonials</a></li><li><a href="/faq.html">FAQ</a></li></ul>
       </div>
       <div>
         <h4>Work together</h4>
